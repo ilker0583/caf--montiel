@@ -1,0 +1,324 @@
+0000.001 (0) Opened log file at time: Wed, 02 Dec 2026 03:02:55 +0000 on http://caf-montiel.local
+0000.011 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.16 WP: 7.1.5 PHP: 8.2.29 (cgi-fcgi, Windows NT MMAEO0307 10.0 build 26200 (Windows 11) AMD64) MySQL: 8.4.0 (max packet size=1073741824) WPLANG: es_GT Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 7.6M | 8M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.017 (0) Free space on disk containing Updraft's temporary directory: 95303.8 MB
+0000.027 (0) Tasks: Backup files: 1 (schedule: manual) Backup DB: 1 (schedule: manual)
+0000.037 (0) Semaphore (fd, wp_options) being initialised
+0000.062 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.082 (0) Set semaphore last lock (fd) time to 2026-12-02 03:02:55
+0000.088 (0) Semaphore lock (fd) complete
+0000.119 (0) Backup run: resumption=0, nonce=aba008d125a5, file_nonce=aba008d125a5 begun at=1796180575 (0s ago), job type=backup
+0000.132 (0) Scheduling a resumption (1) after 300 seconds (1796180875) in case this run gets aborted
+0000.176 (0) Checking if we have a zip executable available
+0000.195 (0) Creation of backups of directories: beginning
+0000.218 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0006.346 (0) Total entities for the zip file: 936 directories, 6529 files (0 skipped as non-modified), 55.9 MB
+0006.367 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0006.606 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 100 files added (on-disk size: 174.3 KB)
+0006.720 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 200 files added (on-disk size: 174.3 KB)
+0006.842 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 300 files added (on-disk size: 174.3 KB)
+0006.965 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 400 files added (on-disk size: 174.3 KB)
+0007.098 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 500 files added (on-disk size: 174.3 KB)
+0007.217 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 600 files added (on-disk size: 174.3 KB)
+0007.314 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 700 files added (on-disk size: 174.3 KB)
+0007.401 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 800 files added (on-disk size: 174.3 KB)
+0007.491 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 900 files added (on-disk size: 174.3 KB)
+0007.581 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1000 files added (on-disk size: 174.3 KB)
+0007.589 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (20.3 MB, 6529 files batched, 1001 (1002) added so far); re-opening (prior size: 174.3 KB)
+0010.346 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1100 files added (on-disk size: 6073.8 KB)
+0010.427 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1200 files added (on-disk size: 6073.8 KB)
+0010.505 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1300 files added (on-disk size: 6073.8 KB)
+0010.585 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1400 files added (on-disk size: 6073.8 KB)
+0010.663 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1500 files added (on-disk size: 6073.8 KB)
+0010.762 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1600 files added (on-disk size: 6073.8 KB)
+0010.843 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1700 files added (on-disk size: 6073.8 KB)
+0010.914 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1800 files added (on-disk size: 6073.8 KB)
+0011.001 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 1900 files added (on-disk size: 6073.8 KB)
+0011.089 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2000 files added (on-disk size: 6073.8 KB)
+0011.099 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (9.9 MB, 6529 files batched, 1001 (2003) added so far); re-opening (prior size: 6073.8 KB)
+0012.909 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2100 files added (on-disk size: 11091.8 KB)
+0013.088 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2200 files added (on-disk size: 11091.8 KB)
+0013.172 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2300 files added (on-disk size: 11091.8 KB)
+0013.259 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2400 files added (on-disk size: 11091.8 KB)
+0013.360 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2500 files added (on-disk size: 11091.8 KB)
+0013.457 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2600 files added (on-disk size: 11091.8 KB)
+0013.532 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2700 files added (on-disk size: 11091.8 KB)
+0013.609 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2800 files added (on-disk size: 11091.8 KB)
+0013.712 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 2900 files added (on-disk size: 11091.8 KB)
+0013.785 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3000 files added (on-disk size: 11091.8 KB)
+0013.794 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (11.1 MB, 6529 files batched, 1001 (3004) added so far); re-opening (prior size: 11091.8 KB)
+0015.338 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3100 files added (on-disk size: 16215.2 KB)
+0015.432 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3200 files added (on-disk size: 16215.2 KB)
+0015.515 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3300 files added (on-disk size: 16215.2 KB)
+0015.618 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3400 files added (on-disk size: 16215.2 KB)
+0015.706 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3500 files added (on-disk size: 16215.2 KB)
+0015.796 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3600 files added (on-disk size: 16215.2 KB)
+0015.873 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3700 files added (on-disk size: 16215.2 KB)
+0015.947 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3800 files added (on-disk size: 16215.2 KB)
+0016.026 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 3900 files added (on-disk size: 16215.2 KB)
+0016.114 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4000 files added (on-disk size: 16215.2 KB)
+0016.124 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (6.6 MB, 6529 files batched, 1001 (4005) added so far); re-opening (prior size: 16215.2 KB)
+0018.279 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4100 files added (on-disk size: 18138.2 KB)
+0018.365 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4200 files added (on-disk size: 18138.2 KB)
+0018.440 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4300 files added (on-disk size: 18138.2 KB)
+0018.514 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4400 files added (on-disk size: 18138.2 KB)
+0018.584 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4500 files added (on-disk size: 18138.2 KB)
+0018.674 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4600 files added (on-disk size: 18138.2 KB)
+0018.762 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4700 files added (on-disk size: 18138.2 KB)
+0018.835 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4800 files added (on-disk size: 18138.2 KB)
+0018.906 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 4900 files added (on-disk size: 18138.2 KB)
+0018.977 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5000 files added (on-disk size: 18138.2 KB)
+0018.989 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (2 MB, 6529 files batched, 1001 (5006) added so far); re-opening (prior size: 18138.2 KB)
+0020.542 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5100 files added (on-disk size: 18933.9 KB)
+0020.629 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5200 files added (on-disk size: 18933.9 KB)
+0020.721 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5300 files added (on-disk size: 18933.9 KB)
+0020.816 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5400 files added (on-disk size: 18933.9 KB)
+0020.905 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5500 files added (on-disk size: 18933.9 KB)
+0020.993 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5600 files added (on-disk size: 18933.9 KB)
+0021.091 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5700 files added (on-disk size: 18933.9 KB)
+0021.176 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5800 files added (on-disk size: 18933.9 KB)
+0021.260 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 5900 files added (on-disk size: 18933.9 KB)
+0021.338 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 6000 files added (on-disk size: 18933.9 KB)
+0021.350 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (4 MB, 6529 files batched, 1001 (6007) added so far); re-opening (prior size: 18933.9 KB)
+0023.173 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 6100 files added (on-disk size: 20173 KB)
+0023.258 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 6200 files added (on-disk size: 20173 KB)
+0023.344 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 6300 files added (on-disk size: 20173 KB)
+0023.428 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 6400 files added (on-disk size: 20173 KB)
+0023.497 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.tmp: 6500 files added (on-disk size: 20173 KB)
+0024.885 (0) Creating zip file manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.list-temp.tmp)
+0024.961 (0) Successfully created zip file manifest (size: 648990)
+0025.354 (0) Created plugins zip (0) - 20944.5 KB in 25.1 s (833.8 KB/s) (sha1: 63849e918e9eaa50016cb3261d47077f32c65994, sha256: 4a0757175116cfb23bd3a755d4d45f1aa624450649a252233b3d9df8d7419b63)
+0025.377 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0025.382 (0) No remote despatch: user chose no remote backup service
+0025.387 (0) Recording as successfully uploaded: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip
+0025.397 (0) Deleting zip manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip.list.tmp)
+0025.409 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0025.414 (0) Number of backup sets in history: 0; groups (db): 1
+0025.419 (0) Number of backup sets in history: 0; groups (files): 1
+0025.424 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0025.452 (0) Beginning creation of dump of themes (split every: 400 MB)
+0026.625 (0) Total entities for the zip file: 383 directories, 1150 files (0 skipped as non-modified), 35.6 MB
+0026.738 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0026.848 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0026.974 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0027.080 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0027.186 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0027.291 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0027.400 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 700 files added (on-disk size: 0 KB)
+0027.484 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.1 MB, 1150 files batched, 780 (780) added so far); re-opening (prior size: 0 KB)
+0029.549 (0) A useful amount of data was added after this amount of zip processing: 4.7 s (normalised: 4.7 s, rate: 5457.8 KB/s)
+0029.561 (0) Performance is good - will increase the amount of data we attempt to batch (time=4.7056510448456, normalised_time=4.6905757279879, max_time=29.554698944092, data points known=1, old_max_bytes=26214400, new_max_bytes=99104085)
+0029.638 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 800 files added (on-disk size: 10031.5 KB)
+0029.761 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 900 files added (on-disk size: 10031.5 KB)
+0029.885 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 1000 files added (on-disk size: 10031.5 KB)
+0029.993 (0) Zip: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.tmp: 1100 files added (on-disk size: 10031.5 KB)
+0031.176 (0) Creating zip file manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.list-temp.tmp)
+0031.203 (0) Successfully created zip file manifest (size: 91420)
+0031.542 (0) Created themes zip (0) - 19741.1 KB in 6.1 s (3248.9 KB/s) (sha1: 533cfef63c0485830e9dbb5cf18a8913b1bf58fc, sha256: 452262b30090ff89d9120e62f690fe50933ce686b0054b544aad4daecdcf9a12)
+0031.563 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0031.569 (0) No remote despatch: user chose no remote backup service
+0031.575 (0) Recording as successfully uploaded: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip
+0031.587 (0) Deleting zip manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip.list.tmp)
+0031.599 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0031.608 (0) Number of backup sets in history: 0; groups (db): 1
+0031.614 (0) Number of backup sets in history: 0; groups (files): 1
+0031.619 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0031.646 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0031.651 (0) Looking for candidates to backup in: C:\Users\mmaeo\Local Sites\caf-montiel\app\public/wp-content/uploads
+0031.657 (0) finding files: 2026: adding to list (1)
+0031.662 (0) finding files: wpforms: adding to list (2)
+0031.668 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0031.755 (0) Total entities for the zip file: 8 directories, 63 files (0 skipped as non-modified), 5.6 MB
+0032.079 (0) Creating zip file manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-uploads.zip.list-temp.tmp)
+0032.088 (0) Successfully created zip file manifest (size: 3492)
+0032.160 (0) Created uploads zip (0) - 3847.6 KB in 0.5 s (8054.4 KB/s) (sha1: ceaf70d0ebb9724f951b1cb3d199094187418891, sha256: fae6dfd3500e9f5fc954d73273dd4c8ca8a7f3e3b0c3d63a44936f0e31498c2a)
+0032.179 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0032.184 (0) No remote despatch: user chose no remote backup service
+0032.190 (0) Recording as successfully uploaded: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-uploads.zip
+0032.201 (0) Deleting zip manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-uploads.zip.list.tmp)
+0032.214 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0032.220 (0) Number of backup sets in history: 0; groups (db): 1
+0032.225 (0) Number of backup sets in history: 0; groups (files): 1
+0032.232 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0032.251 (0) No backup of mu-plugins: excluded by user's options
+0032.262 (0) Beginning backup of other directories found in the content directory (index: 0)
+0032.267 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0032.272 (0) Looking for candidates to backup in: C:\Users\mmaeo\Local Sites\caf-montiel\app\public/wp-content
+0032.278 (0) finding files: index.php: adding to list (1)
+0032.285 (0) finding files: languages: adding to list (2)
+0032.290 (0) finding files: plugins: skipping: this is the plugins directory
+0032.295 (0) finding files: themes: skipping: this is the themes directory
+0032.301 (0) finding files: updraft: skipping: this is the updraft directory
+0032.306 (0) finding files: upgrade: skipping: excluded by options
+0032.311 (0) finding files: uploads: skipping: this is the uploads directory
+0032.345 (0) Total entities for the zip file: 1 directories, 25 files (0 skipped as non-modified), 2.5 MB
+0032.681 (0) Creating zip file manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-others.zip.list-temp.tmp)
+0032.689 (0) Successfully created zip file manifest (size: 1310)
+0032.727 (0) Created others zip (0) - 712.7 KB in 0.4 s (1782.8 KB/s) (sha1: 7724d5b476355dfbcbd49663dcf6cf6823b223d4, sha256: b068419a9202411036db8984ec3efb3826ba0c03f003cf699e859a66e1e996ef)
+0032.749 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0032.754 (0) No remote despatch: user chose no remote backup service
+0032.759 (0) Recording as successfully uploaded: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-others.zip
+0032.771 (0) Deleting zip manifest (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-others.zip.list.tmp)
+0032.782 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0032.788 (0) Number of backup sets in history: 0; groups (db): 1
+0032.794 (0) Number of backup sets in history: 0; groups (files): 1
+0032.799 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0032.837 (0) Saving backup status to database (elements: 8)
+0032.848 (0) Beginning creation of database dump (WordPress DB)
+0032.857 (0) SQL compatibility mode is now: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0032.912 (0) Table wp_options: Total expected rows (via COUNT): 263
+0032.918 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0032.968 (0) Table wp_options: Rows added in this batch (next record: 513): 259 (uncompressed bytes in this segment=788537) in 0.07 seconds
+0033.000 (0) Table wp_options: finishing file(s) (2, 144.3 KB)
+0033.027 (0) Table wp_users: Total expected rows (via COUNT): 1
+0033.034 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.050 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1439) in 0.03 seconds
+0033.074 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0033.100 (0) Table wp_usermeta: Total expected rows (via COUNT): 27
+0033.105 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.117 (0) Table wp_usermeta: Rows added in this batch (next record: 27): 27 (uncompressed bytes in this segment=2826) in 0.03 seconds
+0033.144 (0) Table wp_usermeta: finishing file(s) (2, 1.4 KB)
+0033.172 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 20
+0033.178 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.191 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 71): 20 (uncompressed bytes in this segment=11360) in 0.03 seconds
+0033.262 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 1.6 KB)
+0033.287 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0033.298 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=620) in 0.01 seconds
+0033.319 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0033.340 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 3
+0033.345 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.356 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 3): 3 (uncompressed bytes in this segment=727) in 0.02 seconds
+0033.376 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0033.396 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 40
+0033.402 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.413 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 40): 40 (uncompressed bytes in this segment=4129) in 0.02 seconds
+0033.437 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 0.8 KB)
+0033.465 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0033.477 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=677) in 0.02 seconds
+0033.505 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0033.526 (0) Table wp_comments: Total expected rows (via COUNT): 1
+0033.531 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.542 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2129) in 0.02 seconds
+0033.565 (0) Table wp_comments: finishing file(s) (2, 0.7 KB)
+0033.596 (0) Table wp_links: Total expected rows (via COUNT): 0
+0033.608 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1298) in 0.02 seconds
+0033.629 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0033.661 (0) Table wp_postmeta: Total expected rows (via COUNT): 130
+0033.666 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.679 (0) Table wp_postmeta: Rows added in this batch (next record: 151): 130 (uncompressed bytes in this segment=20086) in 0.03 seconds
+0033.707 (0) Table wp_postmeta: finishing file(s) (2, 3.3 KB)
+0033.736 (0) Table wp_posts: Total expected rows (via COUNT): 75
+0033.741 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.757 (0) Table wp_posts: Rows added in this batch (next record: 77): 75 (uncompressed bytes in this segment=84214) in 0.03 seconds
+0033.788 (0) Table wp_posts: finishing file(s) (2, 9.7 KB)
+0033.808 (0) Table wp_term_relationships: Total expected rows (approximate): 22
+0033.820 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 23 (uncompressed bytes in this segment=982) in 0.01 seconds
+0033.843 (0) Table wp_term_relationships: finishing file(s) (2, 0.4 KB)
+0033.869 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 15
+0033.874 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0033.886 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 15): 15 (uncompressed bytes in this segment=1358) in 0.03 seconds
+0033.912 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.5 KB)
+0033.946 (0) Table wp_termmeta: Total expected rows (via COUNT): 0
+0033.957 (0) Table wp_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=650) in 0.03 seconds
+0033.985 (0) Table wp_termmeta: finishing file(s) (2, 0.4 KB)
+0034.015 (0) Table wp_terms: Total expected rows (via COUNT): 15
+0034.021 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0034.032 (0) Table wp_terms: Rows added in this batch (next record: 15): 15 (uncompressed bytes in this segment=1218) in 0.02 seconds
+0034.055 (0) Table wp_terms: finishing file(s) (2, 0.6 KB)
+0034.076 (0) Table wp_wpforms_analytics_forms: Total expected rows (approximate): 0
+0034.088 (0) Table wp_wpforms_analytics_forms: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=679) in 0.02 seconds
+0034.109 (0) Table wp_wpforms_analytics_forms: finishing file(s) (2, 0.4 KB)
+0034.137 (0) Table wp_wpforms_analytics_snapshots: Total expected rows (via COUNT): 0
+0034.143 (0) Table wp_wpforms_analytics_snapshots: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1105) in 0.02 seconds
+0034.169 (0) Table wp_wpforms_analytics_snapshots: finishing file(s) (2, 0.5 KB)
+0034.201 (0) Table wp_wpforms_logs: Total expected rows (via COUNT): 0
+0034.217 (0) Table wp_wpforms_logs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=736) in 0.03 seconds
+0034.259 (0) Table wp_wpforms_logs: finishing file(s) (2, 0.4 KB)
+0034.290 (0) Table wp_wpforms_payment_meta: Total expected rows (via COUNT): 0
+0034.301 (0) Table wp_wpforms_payment_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=731) in 0.02 seconds
+0034.328 (0) Table wp_wpforms_payment_meta: finishing file(s) (2, 0.4 KB)
+0034.353 (0) Table wp_wpforms_payments: Total expected rows (via COUNT): 0
+0034.364 (0) Table wp_wpforms_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=2011) in 0.02 seconds
+0034.385 (0) Table wp_wpforms_payments: finishing file(s) (2, 0.6 KB)
+0034.416 (0) Table wp_wpforms_product_events_queue: Total expected rows (via COUNT): 0
+0034.422 (0) Table wp_wpforms_product_events_queue: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=800) in 0.02 seconds
+0034.449 (0) Table wp_wpforms_product_events_queue: finishing file(s) (2, 0.4 KB)
+0034.485 (0) Table wp_wpforms_tasks_meta: Total expected rows (via COUNT): 7
+0034.490 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0034.502 (0) Table wp_wpforms_tasks_meta: Rows added in this batch (next record: 8): 7 (uncompressed bytes in this segment=1176) in 0.03 seconds
+0034.529 (0) Table wp_wpforms_tasks_meta: finishing file(s) (2, 0.5 KB)
+0034.538 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_options.table.tmpr514.gz (1/23/fopen): adding to final database dump
+0034.554 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_options.table.gz (2/23/fopen): adding to final database dump
+0034.559 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_users.table.tmpr2.gz (3/23/fopen): adding to final database dump
+0034.565 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_users.table.gz (4/23/fopen): adding to final database dump
+0034.571 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_usermeta.table.tmpr28.gz (5/23/fopen): adding to final database dump
+0034.577 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_usermeta.table.gz (6/23/fopen): adding to final database dump
+0034.582 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_actions.table.tmpr72.gz (7/23/fopen): adding to final database dump
+0034.589 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_actions.table.gz (8/23/fopen): adding to final database dump
+0034.594 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/23/fopen): adding to final database dump
+0034.601 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_claims.table.gz (10/23/fopen): adding to final database dump
+0034.607 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_groups.table.tmpr4.gz (11/23/fopen): adding to final database dump
+0034.612 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_groups.table.gz (12/23/fopen): adding to final database dump
+0034.618 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_logs.table.tmpr41.gz (13/23/fopen): adding to final database dump
+0034.624 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_actionscheduler_logs.table.gz (14/23/fopen): adding to final database dump
+0034.629 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_commentmeta.table.tmpr0.gz (15/23/fopen): adding to final database dump
+0034.635 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_commentmeta.table.gz (16/23/fopen): adding to final database dump
+0034.641 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_comments.table.tmpr2.gz (17/23/fopen): adding to final database dump
+0034.647 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_comments.table.gz (18/23/fopen): adding to final database dump
+0034.653 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_links.table.tmpr0.gz (19/23/fopen): adding to final database dump
+0034.658 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_links.table.gz (20/23/fopen): adding to final database dump
+0034.664 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_postmeta.table.tmpr152.gz (21/23/fopen): adding to final database dump
+0034.670 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_postmeta.table.gz (22/23/fopen): adding to final database dump
+0034.676 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_posts.table.tmpr78.gz (23/23/fopen): adding to final database dump
+0034.683 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_posts.table.gz (24/23/fopen): adding to final database dump
+0034.687 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_term_relationships.table.tmpr100001.gz (25/23/fopen): adding to final database dump
+0034.693 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_term_relationships.table.gz (26/23/fopen): adding to final database dump
+0034.699 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_term_taxonomy.table.tmpr16.gz (27/23/fopen): adding to final database dump
+0034.707 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_term_taxonomy.table.gz (28/23/fopen): adding to final database dump
+0034.714 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_termmeta.table.tmpr0.gz (29/23/fopen): adding to final database dump
+0034.720 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_termmeta.table.gz (30/23/fopen): adding to final database dump
+0034.726 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_terms.table.tmpr16.gz (31/23/fopen): adding to final database dump
+0034.732 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_terms.table.gz (32/23/fopen): adding to final database dump
+0034.737 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_analytics_forms.table.tmpr1.gz (33/23/fopen): adding to final database dump
+0034.744 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_analytics_forms.table.gz (34/23/fopen): adding to final database dump
+0034.750 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_analytics_snapshots.table.tmpr0.gz (35/23/fopen): adding to final database dump
+0034.756 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_analytics_snapshots.table.gz (36/23/fopen): adding to final database dump
+0034.761 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_logs.table.tmpr0.gz (37/23/fopen): adding to final database dump
+0034.767 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_logs.table.gz (38/23/fopen): adding to final database dump
+0034.773 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_payment_meta.table.tmpr0.gz (39/23/fopen): adding to final database dump
+0034.779 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_payment_meta.table.gz (40/23/fopen): adding to final database dump
+0034.785 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_payments.table.tmpr0.gz (41/23/fopen): adding to final database dump
+0034.791 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_payments.table.gz (42/23/fopen): adding to final database dump
+0034.797 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_product_events_queue.table.tmpr0.gz (43/23/fopen): adding to final database dump
+0034.803 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_product_events_queue.table.gz (44/23/fopen): adding to final database dump
+0034.808 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_tasks_meta.table.tmpr9.gz (45/23/fopen): adding to final database dump
+0034.815 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db-table-wp_wpforms_tasks_meta.table.gz (46/23/fopen): adding to final database dump
+0034.848 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db.gz: finished writing out complete database file (169.4 KB)
+0034.892 (0) Total database tables backed up: 23 (backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db.gz, size: 173556, sha1: 107db0551d720f2a769dffed4012e782b30bf046, sha256: 5302a975a207abfcc69b857592ac570c30989a2e12756b5c1f34c5b52ace587a)
+0034.917 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-plugins.zip: plugins: This file has already been successfully processed
+0034.922 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-themes.zip: themes: This file has already been successfully processed
+0034.927 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-uploads.zip: uploads: This file has already been successfully processed
+0034.932 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-others.zip: others: This file has already been successfully processed
+0034.939 (0) backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db.gz: db: This file has not yet been successfully uploaded: will queue
+0034.945 (0) Saving backup history. Total backup size: 44.4 MB
+0034.958 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0034.974 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0034.979 (0) No remote despatch: user chose no remote backup service
+0034.985 (0) Recording as successfully uploaded: backup_2026-12-01-2102_Caf_Montiel_aba008d125a5-db.gz
+0035.002 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0035.008 (0) Number of backup sets in history: 1; groups (db): 1
+0035.013 (0) Examining (for databases) backup set with group_id=0, nonce=aba008d125a5, datestamp=1796180575 (Dec 02 2026 03:02:55)
+0035.021 (0) This backup set is the backup set just made, so will not be deleted.
+0035.021 (0) Number of backup sets in history: 1; groups (files): 1
+0035.027 (0) Examining (for files) backup set with nonce=aba008d125a5, datestamp=1796180575 (Dec 02 2026 03:02:55)
+0035.027 (0) This backup set is the backup set just made, so will not be deleted.
+0035.032 (0) This backup set is the backup set just made, so will not be deleted.
+0035.032 (0) This backup set is the backup set just made, so will not be deleted.
+0035.033 (0) This backup set is the backup set just made, so will not be deleted.
+0035.033 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0035.039 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0035.050 (0) Resume backup (aba008d125a5, 0): finish run
+0035.066 (0) Decremented the semaphore (fd) by 1
+0035.076 (0) Semaphore (fd) unlocked
+0035.081 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0035.099 (0) No email will/can be sent - the user has not configured an email address.
+0035.104 (0) The backup succeeded and is now complete

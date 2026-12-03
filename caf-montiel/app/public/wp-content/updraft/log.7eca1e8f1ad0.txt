@@ -1,0 +1,7 @@
+0000.001 (0) Opened log file at time: Wed, 02 Dec 2026 03:03:19 +0000 on http://caf-montiel.local
+0000.007 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.16 WP: 7.1.5 PHP: 8.2.29 (cgi-fcgi, Windows NT MMAEO0307 10.0 build 26200 (Windows 11) AMD64) MySQL: 8.4.0 (max packet size=1073741824) WPLANG: es_GT Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 7.6M | 8M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.013 (0) Free space on disk containing Updraft's temporary directory: 95283.7 MB
+0000.027 (0) Tasks: Backup files: 1 (schedule: manual) Backup DB: 1 (schedule: manual)
+0000.038 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.044 (0) Semaphore lock (fd, wp_options) failed (line 47)
+0000.049 (0) Failed to gain semaphore lock (fd) - another backup of this type is apparently already active - aborting (if this is wrong - i.e. if the other backup crashed without removing the lock, then another can be started after 3 minutes)
